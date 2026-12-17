@@ -5,8 +5,8 @@ Sobre o trabalho
 
 Este repositório contém os scripts utilizados no trabalho o qual primeiramente valida se está funcionando corretamente como o trabalho base que usou os dados de 2021. Em seguida, validado que estava funcional aplicou-se o script e estudos para os dados de 2025. O primeiro script atualmente é mais uma forma para entender como foram consolidados os dados, execuções e uso real de novos usuários interagindo com este trabalho se dará pelo Script 2.
 
-    Script 1 — Pré-processamento e agregação dos dados (como os .parquet foram construídos a partir dos microdados do INEP)
-    Script 2 — Preparação da Base, Execução do Cenário A, geração de gráficos para comparações, Cenário B, exportação em CSV.
+    Script 1_Montagem_Bases_INEP_GIT.ipynb — Pré-processamento e agregação dos dados (como os .parquet foram construídos a partir dos microdados do INEP)
+    Script 2_Modelos_IDEB_2021_2025_GIT.ipynb — Preparação da Base, Execução do Cenário A, geração de gráficos para comparações, Cenário B, exportação em CSV.
 
 ---
 **IMPORTANTE**
