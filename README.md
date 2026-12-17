@@ -11,8 +11,7 @@ Este repositório contém os scripts utilizados no trabalho o qual primeiramente
 ---
 **IMPORTANTE**
 
-Para reproduzir este estudo, realize o download dos dois arquivos .parquet deste repositório (DADOS_INEP, tanto 2021 quanto 2025).
-Após isso, acesse :
+Para reproduzir este estudo, acesse :
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rafael-Rossato/PrevisaoIDEB/blob/main/2_Modelos_IDEB_2021_2025.ipynb)
 
 
